@@ -1,0 +1,5 @@
+import memory_manager
+
+def get_context(user_input):
+    context = memory_manager.retrieve(user_input)
+    return context
